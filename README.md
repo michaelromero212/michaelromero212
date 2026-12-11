@@ -6,6 +6,18 @@ I bridge the gap between AI development and enterprise-grade deployment. My focu
 
 ### 🛠️ Featured Work
 
+#### [GreenScape Copilot: Grounded RAG Assistant for Small Business](https://github.com/michaelromero212/GreenScape-Copilot)
+*An AI assistant that helps a small lawn-care team answer any customer question in seconds from the company's own guides, then turns that answer into a ready-to-send text or email in one click.*
+- **Problem**: In small service businesses, the know-how lives in a few people's heads. When a customer calls, the front desk has to guess, put them on hold to search binders and old emails, or interrupt the owner out in the field. Customers end up getting a different answer depending on who picks up.
+- **Solution**: A FastAPI + React RAG assistant (ChromaDB, Sentence Transformers, Google Gemini) that answers only from the company's service guides and policies, cites every source with a match score, and says so when the guides don't cover a question. A customer-reply drafter rewrites the grounded answer as a friendly text or email without changing the facts. It is backed by a versioned prompt library, an A/B evaluation harness, and guardrails against prompt injection and PII leaks.
+- **Business Impact**: Confident, consistent answers on the first call, with no hold time and no guessing. New hires get up to speed without pulling the owner off a job. In a 22-case evaluation against the live model, it found the right guide 14/14 times, declined out-of-scope questions 4/4 times, and blocked 4/4 hijack attempts. None of its 28 customer replies invented a price or number.
+
+#### [AI Email Assistant for Microsoft 365](https://github.com/michaelromero212/AI-Email-Assistant)
+*An AI-powered inbox copilot for Outlook that prioritizes email, extracts projects, references, and deadlines, and tracks what still needs a reply.*
+- **Problem**: Busy professionals lose time triaging crowded inboxes. Urgent client emails sit next to newsletters, and invoice numbers, deadlines, and unanswered threads are buried where they're easy to miss.
+- **Solution**: A FastAPI + React/TypeScript app that connects to Microsoft 365 through the Graph API (MSAL delegated auth) and uses Google Gemini to score every email 1–10 with a one-line reason. It groups mail by project, extracts invoice, ticket, and PO numbers and deadlines (including relative ones like "by Friday"), and builds a reply queue that clears itself by checking Sent Items. An AI assistant answers questions about the inbox, and every insight cites its source email. A no-sign-in demo mode runs the full app on a fictional inbox.
+- **Business Impact**: Turns a flat inbox into a prioritized work queue so nothing urgent or overdue slips through. Privacy is built in: email is fetched per request, analyzed in memory, and never stored; HTML is sanitized before display; and citations to emails the model wasn't given are dropped server-side. An offline pytest suite runs in GitHub Actions CI on every push.
+
 #### [eCommerce Fraud & Risk Detection AI Platform](https://github.com/michaelromero212/eCommerce-Fraud-and-Risk-Detection-tool)
 *A production-grade eCommerce Fraud & Risk Detection AI platform demonstrating advanced rules-based scoring, interactive data science visualizations, and generative AI workflow integration.*
 - **Problem**: Security operations and fraud teams are overwhelmed by high volumes of transaction alerts and lack the immediate context needed to quickly distinguish legitimate high-value customers from sophisticated attacks (like Account Takeovers), leading to manual bottlenecks, alert fatigue, and revenue loss.
@@ -64,5 +76,3 @@ I am deeply passionate about **working with data**, **building interactive dashb
 I specialize in building the "connective tissue"—the automation, observability, and data quality guardrails—that makes AI work in production.
 
 [LinkedIn](https://www.linkedin.com/in/michaelromero219/) | [Resume (Contact for Copy)](#)
-
-
